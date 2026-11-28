@@ -7,6 +7,7 @@ import { AuthService } from '../core/services/auth.service';
   selector: 'app-login',
   imports: [RouterLink, ReactiveFormsModule],
   templateUrl: './login.component.html',
+  styleUrl: '../shared/auth.css',
 })
 export class LoginComponent {
   private readonly fb = inject(FormBuilder);

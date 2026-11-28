@@ -8,7 +8,7 @@ import { AuthService } from '../core/services/auth.service';
   selector: 'app-forgetpassword',
   imports: [RouterLink , ReactiveFormsModule],
   templateUrl: './forgetpassword.component.html',
-  styleUrl: './forgetpassword.component.css',
+  styleUrls: ['../shared/auth.css', './forgetpassword.component.css'],
 })
 export class ForgetpasswordComponent {
   step = signal<number>(1);

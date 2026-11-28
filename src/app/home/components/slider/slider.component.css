@@ -10,7 +10,7 @@
 .hero__swiper {
   position: relative;
   overflow: hidden;
-  height: clamp(360px, 36vw, 460px);
+  min-height: clamp(400px, 38vw, 480px);
   border-radius: 28px;
   background: #14532d;
   isolation: isolate;
@@ -18,37 +18,41 @@
 
 .hero__slide {
   position: relative;
+  box-sizing: border-box;
   display: flex;
   align-items: center;
-  padding: clamp(2rem, 7vw, 6.5rem);
+  min-height: clamp(400px, 38vw, 480px);
+  height: auto;
+  padding: clamp(2.5rem, 5vw, 4.25rem) clamp(4.5rem, 7vw, 6.5rem) clamp(3.25rem, 5.5vw, 4.75rem);
   color: #fff;
 }
 
 .hero__image,
 .hero__shade {
   position: absolute;
-  z-index: 0;
   inset: 0;
   width: 100%;
   height: 100%;
 }
 
 .hero__image {
+  z-index: 0;
   left: auto;
   width: 58%;
+  max-width: none;
   object-fit: cover;
   object-position: center;
 }
 
 .hero__shade {
+  z-index: 1;
   background: linear-gradient(90deg, rgb(5 42 23 / 88%) 0%, rgb(5 42 23 / 65%) 44%, rgb(5 42 23 / 8%) 100%);
 }
 
 .hero__content {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   width: min(100%, 530px);
-  padding-bottom: 1rem;
 }
 
 .hero__eyebrow {
@@ -70,12 +74,12 @@
 }
 
 .hero__title {
-  max-width: 12ch;
+  max-width: 14ch;
   margin: 0;
-  font-size: clamp(2.4rem, 5vw, 4.5rem);
+  font-size: clamp(2.1rem, 4.2vw, 3.75rem);
   font-weight: 800;
   letter-spacing: -0.045em;
-  line-height: 1.04;
+  line-height: 1.06;
   text-wrap: balance;
 }
 
@@ -108,7 +112,7 @@
 
 .hero__arrow {
   position: absolute;
-  z-index: 2;
+  z-index: 3;
   top: 50%;
   display: grid;
   width: 46px;
@@ -138,7 +142,7 @@
 
 .hero__pagination {
   position: absolute;
-  z-index: 2;
+  z-index: 3;
   bottom: 1.4rem !important;
   left: 50% !important;
   display: flex;
@@ -171,13 +175,16 @@
   }
 
   .hero__swiper {
-    height: 440px;
+    min-height: 440px;
+    height: auto;
     border-radius: 22px;
   }
 
   .hero__slide {
     align-items: flex-end;
-    padding: 2rem 1.4rem 4.5rem;
+    min-height: 440px;
+    height: auto;
+    padding: 4.5rem 1.4rem 4.5rem;
   }
 
   .hero__image {

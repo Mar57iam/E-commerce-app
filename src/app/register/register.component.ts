@@ -12,6 +12,7 @@ import { AuthService } from '../core/services/auth.service';
   selector: 'app-register',
   imports: [RouterLink, ReactiveFormsModule],
   templateUrl: './register.component.html',
+  styleUrl: '../shared/auth.css',
 })
 export class RegisterComponent {
   private readonly fb = inject(FormBuilder);
